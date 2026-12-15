@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://atarim-qa-brightline.github.io/qa-ap7736-d16-all1/sitemap-index.xml
